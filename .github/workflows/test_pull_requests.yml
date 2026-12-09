@@ -110,7 +110,7 @@ jobs:
     # ----------------
     - name: Install library
       run: |
-        pip install .[dev]
+        pip install ".[dev,opencv-python-headless]"
 
     # ----------------
     # Run checks and tests

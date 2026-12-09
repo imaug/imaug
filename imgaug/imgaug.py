@@ -14,7 +14,6 @@ except ImportError:
     from collections import Iterable
 
 import numpy as np
-import cv2
 import six
 import six.moves as sm
 import skimage.draw
@@ -24,6 +23,18 @@ try:
 except ImportError:
     numba = None
 
+try:
+    import cv2
+except ModuleNotFoundError as exc:
+    if exc.name != "cv2":
+        raise
+
+    raise ImportError(
+        "OpenCV is required by imaug.\n"
+        "Install imaug with one of the following extras:\n"
+        "  pip install 'imaug[opencv-python-headless]'\n"
+        "  pip install 'imaug[opencv-python]'"
+    ) from exc
 
 ALL = "ALL"
 

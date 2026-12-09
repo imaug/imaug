@@ -9,7 +9,7 @@ build:
   tools:
     python: "3.13"
   commands:
-    - pip install .
+    - pip install ".[opencv-python-headless]"
     - pip install -r docs/requirements.txt
     - python docs/scripts/generate_all.py
     - make -C docs html

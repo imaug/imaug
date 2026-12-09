@@ -120,6 +120,9 @@ It converts a set of input images into a new, much larger set of slightly altere
 
 The library supports Python >=3.10;<3.15 .
 
+OpenCV is required but is not installed automatically, allowing you to choose the OpenCV distribution that best fits your environment.
+
+
 <!---
 ### Installation: Anaconda
 
@@ -133,13 +136,13 @@ You can deinstall the library again via `conda remove imgaug`.
 -->
 
 ### Installation: pip
-Install imaug either from [PyPi](https://pypi.org/project/imaug) (can lag behind the GitHub version):
+Install the latest stable `imaug` release directly from [PyPi](https://pypi.org/project/imaug) with the desired OpenCV distribution specified as {extra](https://packaging.python.org/en/latest/specifications/dependency-specifiers/#extras) (i.e. with `opencv-python-headless`) :
 ```bash
-pip install imaug
+pip install imaug[opencv-python-headless]
 ```
 or install the latest version directly from GitHub:
 ```bash
-pip install git+https://github.com/imaug/imaug.git
+pip install "imaug[opencv-python-headless] @ git+https://github.com/imaug/imaug.git"
 ```
 
 For more details, see the [install guide](https://imaug.readthedocs.io/en/latest/source/installation.html)
@@ -1184,7 +1187,7 @@ images_aug = aug(images=images)
 
 To install this packages with all development requirments, clone this repository, and run
 ```
-pip install -e .[dev]
+pip install -e ".[dev,opencv-python-headless]"
 ```
 
 You can run the tests locally via
