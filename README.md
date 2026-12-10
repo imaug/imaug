@@ -1260,7 +1260,9 @@ If this library has helped you during your research, feel free to cite it:
             and De Rainville, François-Michel
             and Fernández, Ismael
             and Graving, Jake
-            and Jelli, Eric
+           and Graving, Jake
+           and Häfele, Felix
+           and Jelli, Eric
             and Kraft, Adam
             and Laporte, Matias
             and Lu, Shih-Li
