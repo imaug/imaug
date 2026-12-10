@@ -136,7 +136,7 @@ You can deinstall the library again via `conda remove imgaug`.
 -->
 
 ### Installation: pip
-Install the latest stable `imaug` release directly from [PyPi](https://pypi.org/project/imaug) with the desired OpenCV distribution specified as {extra](https://packaging.python.org/en/latest/specifications/dependency-specifiers/#extras) (i.e. with `opencv-python-headless`) :
+Install the latest stable `imaug` release directly from [PyPi](https://pypi.org/project/imaug) with the desired OpenCV distribution specified as [extra](https://packaging.python.org/en/latest/specifications/dependency-specifiers/#extras) (i.e. with `opencv-python-headless`) :
 ```bash
 pip install imaug[opencv-python-headless]
 ```
@@ -1260,9 +1260,8 @@ If this library has helped you during your research, feel free to cite it:
             and De Rainville, François-Michel
             and Fernández, Ismael
             and Graving, Jake
-           and Graving, Jake
-           and Häfele, Felix
-           and Jelli, Eric
+            and Häfele, Felix
+            and Jelli, Eric
             and Kraft, Adam
             and Laporte, Matias
             and Lu, Shih-Li
