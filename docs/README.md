@@ -4,7 +4,7 @@
 ```
 conda create -n imaug-docs python=3.13 -
 conda activate imaug-docs
-pip install .
+pip install .[opencv-python-headless]
 pip install -r docs/requirements.txt
 ```
 

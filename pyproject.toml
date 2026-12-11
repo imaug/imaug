@@ -1,0 +1,93 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imaug"
+version = "0.4.4.dev0"
+description = "Image augmentation library for deep neural networks"
+keywords = [
+    "augmentation", "image", "deep learning", "neural network", "CNN", "machine learning",
+    "computer vision", "overfitting"
+]
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.7,<3.15"
+
+authors = [
+    { name = "imaug contributors" },
+    { name = "Alexander B. Jung" },
+]
+
+maintainers = [
+    { name = "Eric Jelli", email = "ej_foss@mailbox.org" },
+]
+
+classifiers = [
+        "Development Status :: 4 - Beta",
+        "Intended Audience :: Science/Research",
+        "Intended Audience :: Developers",
+        "Intended Audience :: Information Technology",
+        "Natural Language :: English",
+        "Operating System :: OS Independent",
+        "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.8",
+        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
+        "Topic :: Scientific/Engineering :: Artificial Intelligence",
+        "Topic :: Scientific/Engineering :: Image Recognition",
+        "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+dependencies = [
+    "six",
+    "numpy>=1.21",
+    "numpy>=2.3 ; python_version >= '3.14'",
+    "scipy",
+    "Pillow",
+    "matplotlib",
+    "scikit-image>=0.18",
+    "imageio",
+    "Shapely",
+    "imagecorruptions-imaug>=1.1.6",
+]
+
+[project.optional-dependencies]
+opencv-python-headless = [
+    "opencv-python-headless<4.13",
+]
+opencv-python = [
+    "opencv-python<4.13",
+]
+opencv-contrib-python-headless = [
+    "opencv-contrib-python-headless<4.13",
+]
+opencv-contrib-python = [
+    "opencv-contrib-python<4.13",
+]
+dev = [
+    "pytest-subtests",
+    "xdoctest >= 0.7.2",
+    "coverage",
+    "pytest-cov",
+    "flake8",
+]
+
+[project.urls]
+Homepage = "https://imaug.readthedocs.io/en/stable/"
+Repository = "https://github.com/imaug/imaug"
+Issues = "https://github.com/imaug/imaug/issues"
+"Codeberg Repository" = "https://codeberg.org/imaug/imaug"
+"Upstream (imgaug)" = "https://github.com/aleju/imgaug"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+namespaces = false

@@ -29,15 +29,26 @@ The below sections explain how to install the library in pip.
 Installation in pip
 -------------------
 
-To install the library via ``pip``, simply execute::
+.. note::
+
+    OpenCV is required but is not installed automatically, allowing you to choose
+    the OpenCV distribution that best fits your environment.
+
+With an already installed OpenCV distribution you can install the library via
+``pip`` by executing::
 
     pip install imaug
 
-This installs the latest version from pypi.
+This installs the latest stable version from PyPi.
+
+If you don't have OpenCV installed, or set up a new Python environment, you can specify
+the OpenCV distribution as `extra`_ i.e. if you want to use ``opencv-python-headless``.::
+
+    pip install imaug[opencv-python-headless]
 
 If you encounter any problems with ``Shapely``, try the following::
 
-    pip install six numpy scipy Pillow matplotlib scikit-image opencv-python imageio
+    pip install six numpy scipy Pillow matplotlib "scikit-image>=0.18" "opencv-python-headless<4.13" imageio "imagecorruptions-imaug>=1.1.6"
     pip install --no-dependencies imaug
 
 The first command installs manually all dependencies except ``Shapely``, the
@@ -49,6 +60,12 @@ release often lags behind the latest version from github by a few months.
 To instead install the very latest version of imgaug use ::
 
     pip install git+https://github.com/imaug/imaug.git
+
+You can also directly install it with an attached OpenCV distribution ::
+
+    pip install "imaug[opencv-python-headless] @ git+https://github.com/imaug/imaug.git"
+
+.. _extra: https://packaging.python.org/en/latest/specifications/dependency-specifiers/#extras
 
 
 ---------
