@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "imaug"
-version = "0.4.4.dev0"
+version = "0.4.4.dev1"
 description = "Image augmentation library for deep neural networks"
 keywords = [
     "augmentation", "image", "deep learning", "neural network", "CNN", "machine learning",
